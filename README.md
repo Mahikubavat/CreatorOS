@@ -126,4 +126,3 @@ npm run build
 ## Notes
 - The project is designed as a creator operating system for planning, execution, and monetization.
 - In local mode, data persists in the browser only.
-- In backend mode, data is persisted in MongoDB and shared across app sessions.
